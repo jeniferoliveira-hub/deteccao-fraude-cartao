@@ -81,3 +81,5 @@ As variáveis V são componentes de PCA, sem significado de negócio conhecido. 
 ## Como rodar
 
 Abra o notebook no Google Colab e use **Executar tudo**. A base é lida pelo [link oficial](https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv) e não fica no repositório. Fora do Colab: `pip install -r requirements.txt`.
+
+## Projeto desenvolvido com apoio de IA(Claude) no código e algumas alterações no texto, para melhor compreensão.
